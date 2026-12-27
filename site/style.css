@@ -42,3 +42,12 @@ footer{background:var(--deep);color:var(--white);padding-block:36px}
 footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px}
 @media(max-width:640px){.hero .in,.two{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-block:24px 0}.hero svg{max-width:460px;margin-inline:auto}
 nav{column-gap:20px}.pics{grid-template-columns:repeat(2,minmax(0,1fr))}.pics.three li:last-child{display:none}dl div{grid-template-columns:minmax(0,1fr)}}
+.pics img,.nopic{display:block;width:100%;height:auto;aspect-ratio:15/17;object-fit:cover;background:var(--white)}
+.nopic{display:grid;place-items:center;padding:16px}
+.pics a{display:block;text-decoration:none}.pics a:hover h3{text-decoration:underline;text-decoration-color:var(--rani);text-decoration-thickness:2px}
+.pics h3,.item h1,.item dd,.item p{overflow-wrap:anywhere}
+.jump{margin-bottom:28px}.jump a{text-decoration:underline}
+.group{scroll-margin-top:16px}.group+.group{margin-top:clamp(40px,6vw,72px)}.group h2{margin-bottom:24px}
+.shots{display:grid;gap:12px}.shots img{display:block;width:100%;height:auto;background:var(--blush)}
+.item dl div{grid-template-columns:minmax(0,1fr) minmax(0,2fr);padding-block:14px}
+.item dt{font-size:18px}
